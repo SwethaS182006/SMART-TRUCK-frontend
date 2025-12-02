@@ -1,0 +1,95 @@
+/* Sidebar main container */
+.sidebar-container {
+    width: 250px;
+    height: 100vh;
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(12px);
+    border-right: 1px solid rgba(255, 255, 255, 0.12);
+
+    padding: 25px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    box-shadow: 5px 0 25px rgba(0, 255, 255, 0.15);
+}
+
+/* Logo section */
+.sidebar-logo {
+    text-align: center;
+    color: cyan;
+    margin-bottom: 20px;
+}
+img {
+    width: 100px;
+    height: 100px;
+}
+.logo-icon {
+    font-size: 45px;
+    text-shadow: 0 0 15px cyan;
+}
+
+.sidebar-logo h2 {
+    margin-top: 5px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* Menu list */
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Single menu item */
+.sidebar-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 12px 14px;
+    border-radius: 12px;
+    cursor: pointer;
+
+    transition: 0.3s ease;
+    color: #e0e0e0;
+    font-size: 15px;
+}
+
+.sidebar-item:hover {
+    background: rgba(0, 255, 255, 0.12);
+    box-shadow: 0 0 10px cyan;
+    transform: translateX(5px);
+}
+
+/* Icons */
+.sidebar-icon {
+    font-size: 20px;
+}
+
+/* Footer / Logout button */
+.sidebar-footer {
+    text-align: center;
+}
+
+.logout-btn {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+
+    background: rgba(255, 0, 0, 0.4);
+    cursor: pointer;
+
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+
+    transition: 0.3s ease;
+}
+
+.logout-btn:hover {
+    background: rgba(255, 0, 0, 0.7);
+    box-shadow: 0 0 12px red;
+}

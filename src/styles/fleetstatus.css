@@ -1,0 +1,42 @@
+.fleet-table-container {
+    margin-top: 20px;
+    width: 95%;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.fleet-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.fleet-table th {
+    background: #f5f5f5;
+    padding: 12px;
+    text-align: left;
+    font-size: 15px;
+    color: #333;
+}
+
+.fleet-table td {
+    padding: 12px;
+    border-top: 1px solid #ddd;
+    font-size: 14px;
+}
+
+.status.running {
+    color: green;
+    font-weight: bold;
+}
+
+.status.idle {
+    color: orange;
+    font-weight: bold;
+}
+
+.status.stopped {
+    color: red;
+    font-weight: bold;
+}

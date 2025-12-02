@@ -1,0 +1,34 @@
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    width: 100%;
+}
+
+.stats-card {
+    padding: 25px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(14px);
+    text-align: left;
+    transition: 0.3s ease;
+}
+
+.stats-card:hover {
+    transform: translateY(-8px);
+    background: rgba(255, 255, 255, 0.09);
+}
+
+.stats-title {
+    font-size: 15px;
+    color: #ddd;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.stats-value {
+    font-size: 34px;
+    font-weight: 700;
+    color: white;
+    text-shadow: 0 0 12px white;
+}

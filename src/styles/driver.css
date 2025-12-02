@@ -1,0 +1,166 @@
+/* MAIN LAYOUT */
+.driver-container {
+  display: flex;
+  height: 100vh;
+  background: #0f172a;
+  color: white;
+  overflow: hidden;
+}
+
+.driver-sidebar {
+  width: 250px;
+}
+
+.driver-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* PAGE CONTENT */
+.driver-page {
+  padding: 20px;
+}
+
+.driver-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.driver-header h2 {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* BUTTONS */
+.btn-add {
+  background: #00eaff;
+  color: black;
+  padding: 8px 15px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 0 10px #00eaff88;
+}
+
+.btn-add:hover {
+  background: #00b7cc;
+}
+
+/* TABLE */
+.driver-table-container {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px #00eaff55;
+  overflow: auto;
+}
+
+.driver-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.driver-table th,
+.driver-table td {
+  padding: 12px;
+  border-bottom: 1px solid #334155;
+}
+
+.driver-table th {
+  text-align: left;
+  color: #00eaff;
+}
+
+/* STATUS CHIP */
+.status-chip {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  color: white;
+}
+
+.status-chip.active {
+  background: green;
+}
+
+.status-chip.inactive {
+  background: red;
+}
+
+/* ACTION BUTTONS */
+.btn-edit {
+  background: #f4b400;
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: none;
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+.btn-delete {
+  background: #ff4444;
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+/* MODAL */
+.driver-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-card {
+  background: #1e293b;
+  padding: 25px;
+  width: 380px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px #00eaff88;
+}
+
+.modal-card h2 {
+  margin-bottom: 15px;
+  color: #00eaff;
+}
+
+.modal-card input,
+.modal-card select {
+  width: 100%;
+  padding: 10px;
+  background: #0f172a;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  outline: none;
+  margin-bottom: 12px;
+}
+
+/* Modal Buttons */
+.modal-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.btn-cancel {
+  background: gray;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+}
+
+.btn-save {
+  background: #00eaff;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  color: black;
+}
